@@ -3,3 +3,5 @@
 !**/.gitkeep
 start_local.sh
 .todo
+venv/
+.DS_Store
